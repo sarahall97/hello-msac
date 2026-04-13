@@ -1,4 +1,4 @@
 # hello-msac
 A GitHUb "Hello, World"
 
-This page was updated on teh web.
+This page was updated on the web.
